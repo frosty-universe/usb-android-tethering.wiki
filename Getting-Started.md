@@ -10,20 +10,26 @@ Connect an Android phone to a Mac over USB and get online as a wired Ethernet ad
 
 ## Install
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/frosty-universe/usb-android-tethering/main/install.sh | sh
-```
-
-The installer downloads the universal release, verifies its SHA-256 checksum, and runs `sudo usb-android-tethering install`. Enter your password once. The daemon starts at boot and connects whenever the phone tethers.
-
-### Homebrew
+### Homebrew (recommended)
 
 ```sh
 brew install frosty-universe/usb-android-tethering/usb-android-tethering
 sudo usb-android-tethering install
 ```
 
-The tap is live: [frosty-universe/homebrew-usb-android-tethering](https://github.com/frosty-universe/homebrew-usb-android-tethering). The formula builds from the tagged source.
+The tap builds the tagged source. No executable is downloaded.
+
+### Source installer
+
+Requires Rust 1.88+:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/frosty-universe/usb-android-tethering/main/install.sh | sh
+```
+
+The script builds the tagged source locally. Releases are source-only.
+
+The tap is live: [frosty-universe/homebrew-usb-android-tethering](https://github.com/frosty-universe/homebrew-usb-android-tethering). Use `brew upgrade` for updates.
 
 ## Connect
 

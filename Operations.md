@@ -46,7 +46,7 @@ No traffic contents are logged.
 
 | Command | Effect |
 | --- | --- |
-| `sudo usb-android-tethering install` | Install binary to `/usr/local/bin`, write launchd plist, create network service. |
+| `sudo usb-android-tethering install` | Install the root-owned daemon at `/Library/PrivilegedHelperTools`, write the launchd plist, and create the network service. |
 | `sudo usb-android-tethering uninstall --purge` | Remove daemon, binary, plist and network service. |
 | `sudo usb-android-tethering cleanup` | Remove leftover `feth` interfaces and service after a crash. |
 

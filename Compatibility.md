@@ -15,7 +15,7 @@
 - **Apple silicon**: M1, M2, M3, M4, M5, M6 (and Pro/Max/Ultra variants), plus the A18 Pro MacBook Neo.
 - **Intel**: the four models listed above for macOS 26.
 
-The release archive is a universal binary (arm64 + x86_64).
+Releases attach no executable. Homebrew and `install.sh` build natively for the current Mac.
 
 ## Phones and protocols
 
@@ -44,7 +44,7 @@ The tool creates a real wired-Ethernet network service. VPN clients that ignore 
 | Lifecycle | App or helper must be started | launchd daemon starts at boot |
 | Interface | GUI + CLI | CLI only |
 | macOS floor | 14 (GUI), 13.3 (CLI) | 11 |
-| Distribution | Source build; arm64 unsigned releases | Universal binary, SHA-256 verified |
+| Distribution | Source build; arm64 unsigned releases | Homebrew or source build; no executable asset |
 | License | MIT | MIT or Apache-2.0 |
 
 Neither project has published a head-to-head throughput test on the same phone and link. This project makes no claim about relative speed.

@@ -22,7 +22,7 @@ The daemon opens no network sockets and listens on nothing. It exchanges frames 
 
 ## Installer
 
-`install.sh` downloads the release archive and `SHA256SUMS` from the same GitHub release, verifies the archive’s SHA-256, extracts only the binary, runs it once with `--version`, and only then calls `sudo install`. Any failed step aborts before anything is installed.
+`install.sh` downloads the tagged source, builds it with Cargo, checks `--version`, and only then calls `sudo` to install the service. Releases attach no executable.
 
 The archive is not signed by Apple; the checksum protects against a corrupted or mismatched download, not against a compromised release.
 
@@ -30,7 +30,7 @@ The archive is not signed by Apple; the checksum protects against a corrupted or
 
 | Path | Owner / mode |
 | --- | --- |
-| `/usr/local/bin/usb-android-tethering` | root:wheel 0755 |
+| `/Library/PrivilegedHelperTools/usb-android-tethering` | root:wheel 0755 |
 | `/Library/LaunchDaemons/com.usb-android-tethering.plist` | root, 0644 |
 | `/var/run/usb-android-tethering.json` | root, 0644 (status only, no secrets) |
 | `/var/log/usb-android-tethering.log` | root, 0644 (no traffic contents) |
